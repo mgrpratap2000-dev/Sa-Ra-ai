@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Myra AI</title>
+<style>
+body{margin:0;background:#101019;color:white;font-family:Arial}
+header{text-align:center;padding:20px;background:#191925;color:#e8a0ff}
+#chat{height:70vh;overflow:auto;padding:15px}
+.msg{padding:13px;margin:10px;border-radius:14px;background:#29293b}
+.user{background:#7046a5;text-align:right}
+form{display:flex;padding:12px;gap:8px}
+input{flex:1;padding:14px;border-radius:12px;border:0;background:#29293b;color:white}
+button{padding:14px;background:#b66be0;color:white;border:0;border-radius:12px}
+</style>
+</head>
+<body>
+<header><h2>MYRA AI ✨</h2>Your Personal AI</header>
+<div id="chat"><div class="msg">Hello! I'm Myra 💜</div></div>
+<form id="form">
+<input id="message" placeholder="Talk to Myra..." required>
+<button>Send</button>
+</form>
+<script>
+const chat=document.getElementById('chat');
+document.getElementById('form').onsubmit=e=>{
+e.preventDefault();
+let input=document.getElementById('message');
+let d=document.createElement('div');
+d.className='msg user';
+d.textContent=input.value;
+chat.appendChild(d);
+input.value='';
+};
+</script>
+</body>
+</html>
